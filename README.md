@@ -1,4 +1,4 @@
-https://jennie-services.42web.io/?page_id=2
+https://jennie-services.42web.io/?i=1
 <img width="1912" height="679" alt="image" src="https://github.com/user-attachments/assets/0f60dc76-0877-45cf-969a-735a3372dd55" />
 
 
